@@ -1,5 +1,4 @@
 # Yilin-Leng-AI-Portfolio
-
 Hi, I'm **Yilin Leng**, a **Computer Science** student at Houston Community College. This repository documents my end-to-end coursework, technical experiments, and model evaluations in **Computer Vision, Machine Learning, and Multimodal AI**.
 
 Rather than treating AI models as black boxes, my work emphasizes understanding how different algorithms behave under real constraints—comparing decision boundaries in classical machine learning, fine-tuning pre-trained object detectors, and systematically auditing where modern Vision-Language Models (VLMs) succeed or hallucinate.
